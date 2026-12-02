@@ -5,12 +5,9 @@ categories: ["최신 보안 이슈"]
 author: "류한솔"
 emoji: "📰"
 ---
-
-나이츠 프론티어 3기 활동 기간 동안 X에서 접한 보안 이슈를 기록한다. 원문 링크와 함께 어떤 일이 있었는지 한 줄로 정리하고, 매월 28건 이상을 모으는 것이 목표다.
+꾸준히 최신 보안 이슈를 스크랩하는 것이 목표이다.
 
 ## 최신 보안 이슈
-
-[✏️ 최신 보안 이슈 작성하기](https://github.com/freshborn-Sol/freshborn-Sol.github.io/edit/master/gatsby-blog/content/Security_NEWS/index.md)
 
 날짜와 원문 링크, 한 줄 요약을 아래에 기록한다. 새 항목은 이전 기록보다 위에 추가한다.
 
