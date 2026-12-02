@@ -1,7 +1,7 @@
 ---
 title: "최신 보안 이슈"
 date: "2026-12-02"
-categories: ["최신보안이슈"]
+categories: ["최신 보안 이슈"]
 author: "류한솔"
 emoji: "📰"
 ---

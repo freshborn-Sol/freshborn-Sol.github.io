@@ -15,9 +15,9 @@ module.exports = {
     "CTF/Wargame",
     "Bug Bounty",
     "블로그/기술문서",
-    "최신보안이슈",
     "논문/컨퍼런스",
     "공모전/자격증",
+    "최신 보안 이슈",
     "그 외"
   ],
   "author": {

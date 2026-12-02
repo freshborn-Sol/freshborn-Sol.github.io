@@ -1,7 +1,7 @@
 ---
 title: "최신 보안뉴스 스크랩"
 date: "2026-11-06"
-categories: ["블로그/기술문서"]
+categories: ["최신 보안 이슈"]
 author: "류한솔"
 emoji: "📰"
 ---
