@@ -1,7 +1,7 @@
 ---
 title: "User-Space Dependency-Aware Rehosting for Linux-Based Firmware Binaries*, (NDSS 2026, Chuan Qin 외) 논문 리뷰"
 date: "2026-12-02"
-categories: ["블로그/기술문서"]
+categories: ["논문/컨퍼런스"]
 ---
 
 # 공유기 웹 서버를 옮겼는데 왜 실행되지 않을까? FIRMWELL 논문 리뷰
