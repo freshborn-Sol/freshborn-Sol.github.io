@@ -9,6 +9,8 @@ categories: ["논문/컨퍼런스"]
 **리뷰 논문** · Chuan Qin 외, *User-Space Dependency-Aware Rehosting for Linux-Based Firmware Binaries*, NDSS 2026  
 [공식 논문 페이지](https://www.ndss-symposium.org/ndss-paper/user-space-dependency-aware-rehosting-for-linux-based-firmware-binaries/) · [원문 PDF](https://www.ndss-symposium.org/wp-content/uploads/2026-s249-paper.pdf)
 
+웹 해킹을 공부하다 보니 공유기 같은 임베디드 기기에서는 웹 서버가 어떻게 돌아가는지도 궁금해졌다. 실제 기기 밖에서 그 서버를 실행하고 분석하려면 무엇이 필요한지 알아보고 싶어서 이 논문을 골랐다. 시작해보자.
+
 ## 기. 웹 서버를 옮기면 실행 환경도 따라올까?
 
 브라우저에서 공유기 관리 페이지를 열면 공유기 안에서 돌아가는 웹 서버가 응답한다. 이 서버가 입력을 어떻게 처리하는지는 실제 기기에서 확인할 수 있다. 분석할 제조사와 모델이 늘어날수록 장비를 하나씩 구해 같은 실험을 반복하기는 어렵다. 그래서 펌웨어를 실제 기기 밖의 분석 환경에서 실행한다. 논문에서는 이 작업을 리호스팅(rehosting)이라고 부른다.
