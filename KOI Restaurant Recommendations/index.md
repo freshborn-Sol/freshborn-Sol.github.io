@@ -1,5 +1,5 @@
 ---
-title: "[KOI] 맛집 추천 풀이ㅍ"
+title: "[KOI] 맛집 추천 풀이"
 date: "2026-12-05"
 categories: ["개발"]
 ---
