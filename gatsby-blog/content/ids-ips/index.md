@@ -1,5 +1,5 @@
 ---
-title: "[미션] IDS/IPS에 대해 알아보자"
+title: "IDS/IPS에 대해 알아보자"
 date: "2026-12-25"
 categories: ["블로그/기술문서"]
 author: "류한솔"
