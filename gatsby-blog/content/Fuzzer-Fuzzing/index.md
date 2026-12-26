@@ -23,11 +23,11 @@ emoji: "🧪"
 
 **커버리지 기반 퍼징**(Coverage-guided fuzzing)은 각 입력으로 프로그램의 어느 부분이 실행됐는지 살피고, 그 결과를 다음 테스트에 활용하는 방식이다. 이전에 실행되지 않았던 코드에 도달한 입력을 보관해 이후 테스트에 사용할 수 있다.
 
-## 3. AFL++와 Jackalope
+## 3. 퍼저
 
 ### AFL++
 
-AFL++ 실습에서는 `afl-clang-fast`로 C 코드를 컴파일했다. 이때 실행 경로를 기록하는 기능을 실행 파일에 넣었다. 이후 `afl-fuzz`가 입력을 바꿔 가며 프로그램을 실행해 실제로 어느 코드가 동작했는지 확인했다.
+C 코드를 `afl-clang-fast`로 컴파일하면 실행 파일에 **어느 코드가 실행됐는지 기록하는 명령**이 들어간다. 그다음 `afl-fuzz`가 여러 입력을 넣어 프로그램을 실행하고, 그 기록을 읽어 실제로 어느 코드가 실행됐는지 확인한다.
 
 ![AFL++ 메시지 길이 검사 결과](./AFL-1.png)
 
@@ -39,7 +39,7 @@ AFL++ 실습에서는 `afl-clang-fast`로 C 코드를 컴파일했다. 이때 �
 
 ### Jackalope
 
-Jackalope 실습에서는 일반 `clang`으로 C 코드를 컴파일했다. Jackalope가 실행 파일을 실행하면 TinyInst가 실행 중에 기록 기능을 붙여 어느 코드가 실행됐는지 확인한다. 이렇게 실행 정보를 기록할 수 있도록 하는 작업을 **계측**이라고 한다.
+먼저 일반 `clang`으로 C 코드를 컴파일해 실행 파일을 만든다. Jackalope가 이 파일을 실행하면 **TinyInst가 실행 중에 기록 기능을 붙여** 어느 코드가 실행됐는지 파악한다. 이렇게 실행 정보를 기록할 수 있도록 하는 작업을 **계측**이라고 한다.
 
 ![Jackalope 충돌과 멈춤 기록](./Jackalope.png)
 
@@ -50,3 +50,5 @@ Jackalope 실습에서는 일반 `clang`으로 C 코드를 컴파일했다. Jack
 ## 참고 자료
 
 - [google/fuzzing 입문 문서](https://github.com/google/fuzzing/blob/master/docs/intro-to-fuzzing.md)
+- [AFL++ GitHub](https://github.com/AFLplusplus/AFLplusplus)
+- [Jackalope GitHub](https://github.com/googleprojectzero/Jackalope)
