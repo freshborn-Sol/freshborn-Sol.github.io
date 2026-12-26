@@ -52,3 +52,5 @@ C 코드를 `afl-clang-fast`로 컴파일하면 실행 파일에 **어느 코드
 - [google/fuzzing 입문 문서](https://github.com/google/fuzzing/blob/master/docs/intro-to-fuzzing.md)
 - [AFL++ GitHub](https://github.com/AFLplusplus/AFLplusplus)
 - [Jackalope GitHub](https://github.com/googleprojectzero/Jackalope)
+- [Fuzzing Study Tistory](https://dhkstn.tistory.com/entry/Fuzzing-Study)
+
