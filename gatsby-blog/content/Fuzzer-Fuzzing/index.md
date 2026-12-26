@@ -1,5 +1,5 @@
 ---
-title: "[미션] Fuzzer와 Fuzzing 알아보기"
+title: "Fuzzer와 Fuzzing 알아보기"
 date: "2026-12-26"
 categories: ["블로그/기술문서"]
 author: "류한솔"
