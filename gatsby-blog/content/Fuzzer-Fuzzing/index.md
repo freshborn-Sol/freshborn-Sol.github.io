@@ -6,7 +6,7 @@ author: "류한솔"
 emoji: "🧪"
 ---
 
-이번 미션에서는 퍼징의 개념과 종류를 정리하고, AFL++와 Jackalope의 동작 방식을 비교했다.
+이번 미션에서는 퍼징의 개념과 종류를 정리하고, AFL++, Jackalope, Radamsa, libFuzzer의 동작 방식을 실습으로 비교했다.
 
 ## 1. 퍼징과 퍼저
 
@@ -47,10 +47,27 @@ C 코드를 `afl-clang-fast`로 컴파일하면 실행 파일에 **어느 코드
 
 이번 실습에서 확인한 차이는 계측 시점이다. **AFL++는 컴파일할 때, Jackalope는 실행 중에** 기록 기능을 붙였다.
 
+### Radamsa
+
+Radamsa는 샘플에 비트 뒤집기나 바이트 삭제 같은 변이 규칙을 적용해 새로운 테스트 입력을 만드는 도구다.
+
+![Radamsa로 만든 변형 입력 5개를 길이 검사 프로그램에 넣은 결과](./Radamsa.png)
+
+정상 메시지 `04 41 42 43 44`를 시드로 넣어 변형 파일 5개를 만들고, 각 파일을 길이 검사 프로그램에 전달했다. 원본은 `ACCEPT`였고, 길이 정보가 실제 본문 길이와 맞지 않은 변형 입력 5개는 모두 `REJECT`였다.
+
+### libFuzzer
+
+libFuzzer는 기존 입력을 변형한 뒤, 새 입력을 테스트 함수에 전달해 반복 실행하는 퍼저다. 실행된 코드의 커버리지를 기록하고, 새로운 코드에 도달한 입력을 다음 테스트에 활용할 수 있다.
+
+![libFuzzer로 메시지 길이 검사 함수를 1,000회 실행한 결과](./libFuzzer.png)
+
+같은 메시지 길이 검사 함수를 호출하고, 실제 판정을 메시지 형식에 따라 계산한 기대 판정과 비교하도록 테스트 코드를 작성했다. 캡처에서는 시드 폴더에 있던 파일 3개를 읽어 **총 1,000회** 실행했다. 이번 실행에서 길이 판정 불일치나 AddressSanitizer 오류는 보고되지 않았다.
+
 ## 참고 자료
 
 - [google/fuzzing 입문 문서](https://github.com/google/fuzzing/blob/master/docs/intro-to-fuzzing.md)
 - [AFL++ GitHub](https://github.com/AFLplusplus/AFLplusplus)
 - [Jackalope GitHub](https://github.com/googleprojectzero/Jackalope)
 - [Fuzzing Study Tistory](https://dhkstn.tistory.com/entry/Fuzzing-Study)
-
+- [Radamsa README](https://gitlab.com/akihe/radamsa/-/blob/master/README.md)
+- [LLVM libFuzzer 공식 문서](https://llvm.org/docs/LibFuzzer.html)
